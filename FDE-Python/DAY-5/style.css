@@ -1,0 +1,405 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    background: #07131d;
+
+    color: #f1f5f9;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+}
+
+
+.container {
+
+    width: min(900px, 90%);
+
+    margin: 90px auto;
+
+}
+
+
+h1 {
+
+    margin-bottom: 15px;
+
+    font-size: 46px;
+
+}
+
+
+.description {
+
+    margin-bottom: 45px;
+
+    color: #9fb6ca;
+
+    font-size: 20px;
+
+    line-height: 1.6;
+
+}
+
+
+/* ----------------------
+   Drop Area
+---------------------- */
+
+
+.drop-area {
+
+    min-height: 210px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 30px;
+
+    border: 2px dashed #34495a;
+
+    border-radius: 16px;
+
+    background: #101e2a;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+
+}
+
+
+.drop-area:hover {
+
+    border-color: #4db7dc;
+
+    background: #132533;
+
+}
+
+
+.drop-area.dragging {
+
+    border-color: #4db7dc;
+
+    background: #173142;
+
+}
+
+
+.drop-area h2 {
+
+    margin: 0 0 12px;
+
+}
+
+
+.drop-area p {
+
+    margin: 0;
+
+    color: #98adc1;
+
+    font-size: 18px;
+
+}
+
+
+/* ----------------------
+   File List
+---------------------- */
+
+
+.file-list {
+
+    margin-top: 35px;
+
+}
+
+
+.empty-message {
+
+    color: #94a3b8;
+
+    text-align: center;
+
+}
+
+
+.file-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-bottom: 15px;
+
+    padding: 18px;
+
+    border: 1px solid #304557;
+
+    border-radius: 14px;
+
+    background: #10202c;
+
+}
+
+
+.file-icon {
+
+    width: 75px;
+
+    height: 75px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    background: #071520;
+
+    color: #9bb7cf;
+
+    font-weight: bold;
+
+}
+
+
+.file-info {
+
+    flex: 1;
+
+    min-width: 0;
+
+}
+
+
+.file-name {
+
+    margin-bottom: 7px;
+
+    font-size: 18px;
+
+    word-break: break-word;
+
+}
+
+
+.file-size {
+
+    color: #8da3b7;
+
+    font-size: 14px;
+
+}
+
+
+.file-status {
+
+    margin-top: 7px;
+
+    color: #9fb6ca;
+
+    font-size: 14px;
+
+}
+
+
+.success {
+
+    color: #52d69a;
+
+}
+
+
+.error {
+
+    color: #ff6969;
+
+}
+
+
+.remove-button {
+
+    border: none;
+
+    background: transparent;
+
+    color: #9db3c7;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+}
+
+
+/* ----------------------
+   Progress Bar
+---------------------- */
+
+
+.progress-track {
+
+    height: 7px;
+
+    margin-top: 12px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background: #263949;
+
+}
+
+
+.progress-bar {
+
+    width: 0%;
+
+    height: 100%;
+
+    background: #4db7dc;
+
+    transition: width 0.2s ease;
+
+}
+
+
+/* ----------------------
+   Buttons
+---------------------- */
+
+
+.button-row {
+
+    display: flex;
+
+    gap: 14px;
+
+    margin-top: 30px;
+
+}
+
+
+button {
+
+    padding: 16px 29px;
+
+    border-radius: 11px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+}
+
+
+.upload-button {
+
+    border: none;
+
+    background: #4db7dc;
+
+    color: #07131d;
+
+}
+
+
+.upload-button:hover {
+
+    background: #70c9e7;
+
+}
+
+
+.clear-button {
+
+    border: 1px solid #354b5e;
+
+    background: transparent;
+
+    color: #f1f5f9;
+
+}
+
+
+button:disabled {
+
+    cursor: not-allowed;
+
+    opacity: 0.45;
+
+}
+
+
+.overall-status {
+
+    margin-top: 25px;
+
+    color: #9fb6ca;
+
+    font-size: 17px;
+
+}
+
+
+/* ----------------------
+   Responsive
+---------------------- */
+
+
+@media (max-width: 600px) {
+
+    .container {
+
+        margin: 40px auto;
+
+    }
+
+
+    h1 {
+
+        font-size: 34px;
+
+    }
+
+
+    .button-row {
+
+        flex-direction: column;
+
+    }
+
+
+    button {
+
+        width: 100%;
+
+    }
+
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>S3 File Upload</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <main class="container">
+
+        <!-- Page heading -->
+
+        <h1>
+            Upload files to S3
+        </h1>
+
+        <p class="description">
+            Each upload goes straight to your bucket,
+            triggers the destination Lambda,
+            and sends an SNS alert.
+        </p>
+
+
+        <!-- Drop area -->
+
+        <div
+            id="dropArea"
+            class="drop-area"
+        >
+
+            <h2>
+                Drop files here
+            </h2>
+
+            <p>
+                or click to browse.
+                Images get a preview.
+                Max 10 MB per file.
+            </p>
+
+
+            <input
+                type="file"
+                id="fileInput"
+                multiple
+                hidden
+            >
+
+        </div>
+
+
+        <!-- Selected files -->
+
+        <div
+            id="fileList"
+            class="file-list"
+        >
+
+            <p class="empty-message">
+                No files selected yet.
+            </p>
+
+        </div>
+
+
+        <!-- Buttons -->
+
+        <div class="button-row">
+
+            <button
+                id="uploadButton"
+                class="upload-button"
+            >
+
+                Upload files
+
+            </button>
+
+
+            <button
+                id="clearButton"
+                class="clear-button"
+            >
+
+                Clear list
+
+            </button>
+
+        </div>
+
+
+        <!-- Overall status -->
+
+        <div
+            id="overallStatus"
+            class="overall-status"
+        ></div>
+
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
